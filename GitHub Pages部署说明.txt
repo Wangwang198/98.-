@@ -1,14 +1,14 @@
 98班毕业纪念册 - GitHub Pages 部署说明
 
-1. 将本文件夹内的全部内容上传到 GitHub 仓库根目录。
-2. 打开仓库 Settings -> Pages。
-3. 在 Build and deployment 中选择 Deploy from a branch。
-4. Branch 选择 main，目录选择 /(root)，点击 Save。
-5. 等待部署完成后，使用 GitHub Pages 显示的网址访问。
+上传方式：
+1. 解压本压缩包。
+2. 打开里面的“98班纪念册_GitHub_Pages适配版_新”文件夹。
+3. 将该文件夹里面的全部内容上传到 GitHub 仓库根目录，不要再套一层外部文件夹。
+4. 在 GitHub 仓库打开 Settings -> Pages。
+5. 选择 Deploy from a branch，Branch 选择 main，目录选择 /(root)，保存。
 
 说明：
-- index.html 是 GitHub Pages 默认首页。
-- 原始网页文件“98班毕业纪念册.html”保留。
-- 视频位于“视频/兼容版/”，网页已直接使用这四个原有 MP4 文件。
-- 视频未重新编码、压缩或转码；照片、网页文字、音乐和交互内容均保留。
-- 原上传包中包含的是四个兼容版 MP4，并未包含另外的 HEVC 原始视频。
+- index.html 是新增的默认首页文件，它与原始“98班毕业纪念册 (1).html”内容完全一致。
+- 原始 HTML、视频、照片数据及其他文件均保留；网页源码未作内容修改。
+- 本包内四个 MP4 文件沿用上传压缩包中的版本，没有再次压缩或转码。
+- 网页中的照片和背景音乐数据已嵌入 HTML 文件中。
